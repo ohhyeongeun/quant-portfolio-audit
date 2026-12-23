@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-portfolio-audit"
+version = "0.1.0"
+description = "Quantitative portfolio audit: metrics, optimisation, backtesting (not investment advice)"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+charts = ["matplotlib>=3.6"]
+
+[project.scripts]
+quant-portfolio-audit = "quant_portfolio_audit.cli:main"
+
+[tool.setuptools]
+packages = ["quant_portfolio_audit"]

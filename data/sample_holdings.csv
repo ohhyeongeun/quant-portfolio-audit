@@ -1,0 +1,6 @@
+ticker,weight
+KR_STOCK,0.35
+US_STOCK,0.3
+BOND,0.2
+GOLD,0.05
+REIT,0.1
